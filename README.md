@@ -1,4 +1,8 @@
 # AETHER-X v2.1: Advanced Autonomous Federated Intelligence
+<img width="1902" height="852" alt="Screenshot 2026-04-03 082227" src="https://github.com/user-attachments/assets/59da8e45-8bc4-4ece-bfb8-ae9d0294bbff" />
+<img width="1901" height="841" alt="Screenshot 2026-04-03 082329" src="https://github.com/user-attachments/assets/a088c390-6c3f-4f05-b16e-c55d8e7255b3" />
+<img width="1898" height="851" alt="Screenshot 2026-04-03 082420" src="https://github.com/user-attachments/assets/ad68d3ab-6a39-4617-b353-053312ce67e0" />
+<img width="1920" height="842" alt="Screenshot 2026-04-03 082508" src="https://github.com/user-attachments/assets/b2a67236-5916-421a-a726-48c8f823af16" />
 
 AETHER-X v2.1 is a production-grade distributed AI system designed for high-availability scientific infrastructure (CERN-scale). It features an upgraded **Cognitive Brain Engine** with adaptive learning and an **LSTM Autoencoder** for deep time-series anomaly detection.
 
@@ -73,5 +77,4 @@ AETHER-X v2.1 is a production-grade distributed AI system designed for high-avai
 - **Reasoning Confidence**: The Brain assigns confidence scores to all decisions, allowing for human-in-the-loop overrides in critical scenarios.
 - **Fault Tolerance**: Distributed architecture ensures the system continues to function even if individual nodes fail.
 
----
-*Developed for CERN Distributed Systems Architecture Research*
+
